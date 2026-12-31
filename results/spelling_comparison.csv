@@ -1,0 +1,13 @@
+﻿word,spelling,token_count,token_ids
+Learning,learning,1,[67907]
+Learning,Learning,1,[54609]
+Learning,lear ning,2,"[5333, 16374]"
+Computer,computer,1,[76982]
+Computer,Computer,1,[50411]
+Computer,komputer,2,"[6382, 14879]"
+Beautiful,beautiful,1,[166632]
+Beautiful,beautifull,3,"[103150, 366, 754]"
+Beautiful,beautyful,3,"[103150, 88, 1500]"
+Technology,technology,1,[103757]
+Technology,tecnology,3,"[411, 10812, 3035]"
+Technology,technologi,2,"[33128, 36676]"
